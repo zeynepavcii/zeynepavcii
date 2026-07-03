@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Zeynep 👋
 
-<!--
-**zeynepavcii/zeynepavcii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Student at Üsküdar University
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Currently learning C Programming
+- 📚 Studying Data Structures and Algorithms
+- 🤖 Interested in Artificial Intelligence
+- 🌱 Improving my software engineering skills every day
+
+## 🛠️ Technologies I'm Learning
+
+- C
+- Git & GitHub
+- Python (Soon)
+- SQL (Soon)
+
+## 🎯 2026 Goals
+
+- Build real-world software projects
+- Master Data Structures and Algorithms
+- Learn Python for AI
+- Create a strong GitHub portfolio
