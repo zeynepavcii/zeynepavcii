@@ -13,8 +13,7 @@
 
 - C
 - Git & GitHub
-- Python (Soon)
-- SQL (Soon)
+- Java
 
 ## 🎯 2026 Goals
 
